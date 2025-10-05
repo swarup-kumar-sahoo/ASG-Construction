@@ -7,7 +7,7 @@ const About = () => {
           {/* Left Content */}
           <div>
             <h2 className="text-4xl md:text-5xl font-bold text-gray-900 leading-tight">
-              About <span className="text-orange-600">ASG Group</span>
+              About <a href="/planning"><span className="text-orange-600">ASG Group</span></a> 
             </h2>
             <p className="mt-6 text-lg text-gray-700">
               We are a team of passionate builders and engineers dedicated to 
